@@ -1,0 +1,6 @@
+customer_id,name,email,city,joined_date
+1,Alice Johnson,alice@email.com,New York,2022-01-15
+2,Bob Smith,bob@email.com,Chicago,2022-03-22
+3,Carol White,carol@email.com,Denver,2022-06-10
+4,David Brown,david@email.com,Austin,2023-01-05
+5,Eva Martinez,eva@email.com,Seattle,2023-04-18
